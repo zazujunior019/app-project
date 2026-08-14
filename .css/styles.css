@@ -1,0 +1,510 @@
+@import "variables.css";
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    min-height: 100vh;
+    font-family: var(--font-family);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--text-md);
+    transition: 
+     background var(--transition) ,
+     color var(--transition);
+}
+.button{
+    border: 0;
+    cursor: pointer;
+    color: inherit;
+
+}
+.appshell{
+    width: min(100%, 430px);
+    min-height: 100vh;
+    margin-inline: auto;
+    padding: var(--space-4);
+    padding-bottom: 2px;
+    background: var(white);
+}
+textarea
+button{
+    font: inherit;
+}
+.topbar{
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.brand 
+.review
+.profilehero{
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+
+}
+.brand{
+    font-weight: 700;
+    
+}
+.brandavatar{
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    background-color: var(--color-surface-2);
+    border-radius: 50%;
+    font-size: 0.85rem;
+}
+.iconbtn{
+    width: 34px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+}
+.iconbtn:hover{
+    background-color: var(--color-surface-2);
+    
+}
+.thintoggle{
+    font-size: 1.1rem;
+}
+.menutoggle{
+    display: flex;
+    gap: 3px;
+}
+.menutoggle span{
+    width: 14px;
+    height: 1.5px;
+    background-color: currentColor;
+}
+.topaction{
+    display: flex;
+    gap: var(--space-2);
+}
+.mainnav{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: var(--space-3);
+    
+    border-bottom: 1px solid var(--color-border);
+}
+.navlink{
+    border: 0;
+    position: relative;
+    padding: var(--space-3) var(--space-2);
+    background: transparent;
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+
+}
+.navlink::after{
+    content: "";
+    left: 20%;
+    right: 20%;
+    position: absolute;
+    bottom: -1px;
+    height: 2px;
+    background: transparent;
+}
+.navlink
+.active{
+    color: var(--color-primary);
+}
+.navlink.active::after{
+    background-color: var(--color-primary);
+}
+.page{
+    display: none;
+}
+.activepage{
+    display: block;
+}
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+.eyebrow{
+    letter-spacing: 0.12rem;
+    color: var(--color-primary);
+    font-size: 0.58rem;
+    font-weight: 700;
+    margin-bottom: var(--space-1);
+}
+h1{
+    font-size: var(--text-xl);
+}
+h2{
+    font-size: var(--text-lg);
+}
+.muted{
+    color: var(--color-muted);
+}
+.monthlabel span{
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+}
+.card{
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+
+}
+.calendercard{
+    padding: var(--space-4);
+
+}
+.calenderheader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+    font-size: 1.3rem;
+}
+.calenderarrows{
+    width: 28px;
+    height: 28px;
+    background: transparent;
+    color: var(--color-muted);
+    font-size: 1.3rem;
+    border-radius: 50%;
+    border: 0;
+
+}
+.calendergrid{
+    display: grid;
+    grid-template-columns: repeat(7 , 1fr);
+    gap: 3px;
+    text-align: center;
+
+}
+.weekdays{
+    margin-bottom: var(--space-1);
+    color: var(--color-muted);
+    font-size: 0.55rem;
+}
+.dates span{
+    min-height: 30px;
+    align-items: center;
+    border-radius: var(--radius-md);
+    font-size: 0.62rem;
+}
+.muteddate{
+   color: var(--color-muted);
+}
+.selecteddate{
+    background-color: var(--color-primary);
+
+}
+.dates span:not(.muteddate):hover{
+    background: var(--color-surface-2);
+}
+.emptystate{
+    min-height: 180px;
+    place-items: center;
+    display: grid;
+    text-align: center;
+    align-items: center;
+    gap: var(--space-1);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+    font-size: var(--text-sm);
+}
+.moonicon{
+    color: var(--color-text);
+    font-size: 1.2rem;
+}
+.primarybtn{
+    width: 100%;
+    min-height: 38px;
+    padding: var(--space-2) var(--space-3) var(--space-4);
+    color: black;
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    transition: transform var(--transition), background var(--transition);
+}
+.primarybtn:hover{
+    background-color: var(--color-primary-hover);
+    transform: translateY(-1px);
+}
+.schedulebtn{
+    margin: var(--space-2);
+}
+.profilehero{
+    position: relative;
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+    background: linear-gradient(135deg,  var(--color-surface) var(--color-surface-2));
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    flex-wrap: wrap;
+}
+.prifilehero h2{
+    font-size: 1.25rem;
+
+}
+.profilehero .muted{
+    margin-top: 4px;
+    font-size: 1.25rem;
+}
+.profilehero .outlinebtn{
+    margin-left: auto;
+
+}
+.profileavatar{
+    width: 40px;
+    height: 40px;
+    color: white;
+    border-radius: 50%;
+    flex: 0 0 center;
+    font-weight: 700;
+    place-items: center;
+    display: grid;
+
+    background: linear-gradient(135deg, #277df5, #78b7ff);
+}
+.profileavatar
+.large{
+    width: 58px;
+    height: 58px;
+    font-size: 1.1rem
+}
+.outlinebtn{
+    padding: var(--space-2) var(--space-3);
+    background: transparent;
+    border: 1px solid var(--color-border);
+    font-size: var(--text-sm);
+}
+.outlinebtn:hover{
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+.profilegrid{
+    display: grid;
+    gap: var(--space-3);
+}
+.profilegrid .card{
+    padding: var(--space-3);
+}
+.cardheading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+}
+.aboutcard > p{
+    color: var(--color-muted);
+    line-height: 1.6;
+    font-size: var(--text-sm);
+}
+.statusdot{
+    color: var(--color-success);
+    font-size: var(--text-sm);
+}
+.stats{
+    display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+    margin-top: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+}
+.stats div + div{
+    border-left: 1px solid var(--color-border);
+
+}
+.stats strong, span{
+    display: block;
+}
+.stats strong{
+    margin-bottom: 3px;
+}
+.stats span{
+    color: var(color --color-muted);
+    font-size: var(--text-lg);
+}
+.staglist
+ .reviewtag{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+
+}
+.staglist span .reviewertag button{
+    padding-inline: 6px 9px;
+    background: var( --color-surface-2);
+    border: 1px solid var(--color-border);
+    color: var(--color-muted);
+    border-radius: var(--color-muted);
+    font-size: 0.62rem;
+}
+.quotecard{
+    position: relative;
+    overflow: hidden;
+}
+.quotemark{
+    top: -10px;
+    position: absolute;
+    right: -10px;
+    color: var(--color-primary);
+    font-size: 0.5rem;
+    opacity: 0.15rem;
+}
+.quotecard p{
+    max-width: 260px;
+    font-size: var(--text-md);
+    line-height: 1.5;
+    
+}
+.quotecard  small{
+  display: flex;
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+}
+.actioncontactcard{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25px 1fr;
+    align-items: center;
+    background: transparent;
+    border-bottom: 1px solid var(--color-border);
+    text-align: center;
+    font-size: var(--text-sm);
+}
+.actionrow:last-child{
+    border-bottom: 0;
+}
+.actionrow b{
+    color: var(--color-muted);
+}
+.reviewspage{
+        
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+    background: linear-gradient(135deg,  var(--color-surface) var(--color-surface-2));
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    flex-wrap: wrap;
+}
+.heading{
+    
+    gap: var(--space-5);
+    padding: var(--space-2);
+    padding-left: var(--space-5); 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.eyebrow{
+    color: var(--color-primary);
+    font-size: 0.75rem;
+}
+.heading h1{
+    font-weight: 700;
+    font-size: 1.55rem;
+}
+.heading strong{
+    font-size: 0.75rem;
+    margin-top: 65px;
+   
+
+
+}
+.heading span{
+   
+    font-size: var(--text-sm);
+}
+.ratingsummary{
+    text-align: right;
+
+}
+.reviewer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3);
+}
+.ratetitle{
+ text-align: center;
+ margin-top: 30px;
+}
+.stars{
+    display: flex;
+    justify-content: center;
+    border: 0;
+    gap: var(--space-4);
+    padding: var(--space-3);
+}
+.stars 
+.datarating{
+    color: var(--color-bg);
+    cursor: pointer;
+    font-size: var(--text-lg);
+    border: 0;
+    
+}
+.feedback{
+    margin-top: var(--space-1);
+}
+.feedback label{
+    display: block;
+    font-size: var(--text-xl);
+    font-weight: bold;
+    margin-bottom: var(--space-6);
+}
+.feedback textarea{
+    width: 100%;
+    height: 170px;
+    resize: none;
+    background: var(--color-bg);
+    border: 1px solid var(--color-muted);
+    border-radius: 15px;
+    color: white;
+    padding: var(--space-5);
+    font-size: var(--text-md);
+    outline: none;
+}
+.reviewtag{
+    display: grid;
+    gap: var(--space-4);
+        grid-template-columns: repeat(4 , 1fr);
+    
+
+}
+.reviewtag button{
+    padding: var(--space-1);
+    border-radius: 30px;
+    background: var(--color-bg);
+    border: 1px solid var(--color-muted);
+    color: var(--color-muted);
+    cursor: pointer;
+    font-size: var(--text-sm);
+}
+.reviewtag
+.selectedtag{
+    background: var(--color-primary);
+    color: white;
+    border-color: #78b7ff;
+
+}
+.reviewspage 
+.primarybtn{
+    margin-top: 45px;
+}

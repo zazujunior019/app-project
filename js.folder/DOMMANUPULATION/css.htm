@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    :root{
+        --color-bg: #f5f5f5;
+        --card: #fff;
+        --text: #222;
+        --muted: #666;
+        --primary: #1677ff;
+    }
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        margin-top: 15%;
+        padding: 20px;
+        min-width: 100vh;
+        display: grid;
+        place-items: center;
+        background: var(--color-bg);
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--text);
+
+    }
+    .card{
+        width: min(100% , 500px);
+        padding: 24px;
+        background-color: var(--color-bg);
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    p{
+        color: var(--muted);
+        line-height: 1.6;
+    }
+    .extra-text{
+        display: none;
+    }
+    .extra-text.show{
+        display: inline;
+    }
+    button{
+        padding: 9px 16px;
+        border: 0;
+        border-radius: 6px;
+        background: var(--primary);
+        color: white;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <article class="card">
+        <h1>About Carlos</h1>
+        <p>
+            Carlos is an experienced waiter who enjoys creating warm and confortable
+            experience for every Customer.
+    
+        <span class="extra-text" id="extraText">
+            He has worked in a restuarants for five years and is the especialy
+            passionate about customer services, fast communication, and making sure every guess
+            feels welcome.
+        </span>
+         </p>
+        <button id="readmorebtn">
+            read more
+        </button>
+       
+    </article>
+    <script>
+        const button = document.getElementById("readmorebtn");
+        const extraText = document.querySelector("#extraText");
+
+        button.addEventListener("click", () => {
+            console.log(button)
+            console.log(extraText)
+            extraText.classList.toggle("show");
+
+            if( extraText.classList.contains("show")){
+                button.textContent = "read less";
+            } else {
+                button.textContent = "read more"
+            }
+
+
+        });
+    </script>
+</body>
+</html>

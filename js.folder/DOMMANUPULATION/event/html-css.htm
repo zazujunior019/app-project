@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: lightgray;
+            margin-bottom: 10px;
+        }
+        .highlight{
+            background-color: yellow;
+            border: 2px solid orange;
+        }
+        .hidden{
+            display: none;
+
+        }
+        .card{
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="box-1"></div>
+    <div class="box card" id="box-2"></div>
+    <p id="secretMessage" class="hidden">you found the secret message</p>
+
+
+
+
+    <script>
+        const box1 = document.getElementById("box-1");
+        box1.style.backgroundColor = "steelblue";
+        box1.style.width = "150px";
+        const box2 = document.getElementById("box-2");
+        box2.classList.add("highlight");
+        console.log(box2.classList.contains("highlight"));
+     const px = document.getElementById("secretMessage")
+     px.classList.remove("hidden");
+
+    </script>
+</body>
+</html>

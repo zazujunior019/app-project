@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main-p{
+            display: none;
+        }
+        #main-p.see{
+            display: inline;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <p id="main-p"> this is the Text</p>
+
+    <button id="btn">hello</button>
+     <script>
+        const button = document.getElementById("btn");
+        const main = document.querySelector("#main-p");
+
+        button.addEventListener("click", () => {
+            console.log(button)
+            console.log(main)
+            main.classList.toggle("see");
+
+            if( main.classList.contains("see")){
+                button.textContent = "read less";
+            } else {
+                button.textContent = "read more"
+            }
+
+
+        });
+        </Script>
+</body>
+</html>
